@@ -153,7 +153,7 @@ $('file').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileRe
 try{const u=localStorage.getItem('logo');if(u)show(u)}catch(x){}
 draw();
 </script><canvas id="war" aria-label="معركة متحركة"></canvas>
-<style>#war{display:block;width:100%;background:linear-gradient(#0b1f45,#31558c 30%,#8a7a55 30.2%,#4d3f2a)}@media print{#war{display:none}}</style>
+<style>body{min-width:1536px}#war{display:block;width:1536px;margin:0 auto;background:linear-gradient(#0b1f45,#31558c 30%,#8a7a55 30.2%,#4d3f2a)}@media print{#war{display:none}}</style>
 <script>
 (()=>{const cv=document.getElementById('war'),g=cv.getContext('2d'),R=(a,b)=>a+Math.random()*(b-a);
 let W,H,U=[],S=[],FX=[],touching=false,idleAt=0,last=0;
