@@ -1,0 +1,19 @@
+{
+  "name": "ppt-academy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GitHub HTML Files Manager for alaamohammed864/ppt-academy",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
